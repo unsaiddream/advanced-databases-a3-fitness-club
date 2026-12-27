@@ -1,0 +1,20 @@
+{
+  "trainers": [
+    {"_id":"t01","name":"Amina Sadykova","specialty":"Strength training"}
+  ],
+  "members": [
+    {"_id":"m01","name":"Dana Iskakova","joinedAt":{"$date":"2026-09-01T00:00:00Z"},"trainerId":"t01"}
+  ],
+  "plans": [
+    {"_id":"p01","trainerId":"t01","title":"Beginner strength","exercises":[{"position":1,"name":"Goblet squat","targetSets":3,"targetReps":10},{"position":2,"name":"Lat pulldown","targetSets":3,"targetReps":12}]}
+  ],
+  "assignments": [
+    {"_id":"a01","memberId":"m01","planId":"p01","planTitle":"Beginner strength","startAt":{"$date":"2026-12-01T00:00:00Z"},"status":"active"}
+  ],
+  "workouts": [
+    {"_id":"w01","memberId":"m01","assignmentId":"a01","startedAt":{"$date":"2026-12-20T12:00:00Z"},"localDate":"2026-12-20","timeZone":"Asia/Almaty","durationMinutes":45,"exercises":[{"name":"Goblet squat","sets":[{"reps":10,"weightKg":16.0},{"reps":10,"weightKg":16.0}]},{"name":"Lat pulldown","sets":[{"reps":12,"weightKg":30.0}]}]}
+  ],
+  "dailyActivity": [
+    {"_id":"d01","memberId":"m01","localDate":"2026-12-20","steps":8120,"calories":480.5,"workoutCount":1,"workoutMinutes":45}
+  ]
+}
